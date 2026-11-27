@@ -285,6 +285,23 @@ export const RESUME_DATA: ResumeData = {
   ],
   projects: [
     {
+      title: "hype-orders: Hyperliquid Order-Book & Liquidation Panel",
+      techStack: [
+        "Python",
+        "WebSockets",
+        "SQLite",
+        "Docker Compose",
+        "JavaScript",
+        "GitHub Actions",
+      ],
+      description:
+        "Built a self-hosted, read-only market-data panel for Hyperliquid perpetuals. A Python collector rebuilds order books from the websocket diff feed, re-subscribed every 30 s and spot-checked against REST at the same block time, detects order-book walls and liquidation levels, and schedules wallet polling as a priority queue inside a 1200-weight/min rate budget. Read-only HTTP API with freshness-aware health checks; 146 unit tests on replayed live-feed fixtures, CI on GitHub Actions, shipped as a Docker Compose stack.",
+      link: {
+        label: "github.com",
+        href: "https://github.com/hagrace4/hype-orders",
+      },
+    },
+    {
       title: "ML Pipeline Deployment System",
       techStack: [
         "Python",
