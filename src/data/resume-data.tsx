@@ -210,7 +210,6 @@ export const RESUME_DATA: ResumeData = {
   skills: [
     "Python",
     "Bash",
-    "Go",
     "Infrastructure as Code (IaC)",
     "AWS CloudFormation",
     "OpenTofu / Terraform",
@@ -331,17 +330,6 @@ export const RESUME_DATA: ResumeData = {
         href: "https://github.com/hagrace4/homelab-k8s",
       },
     },
-    {
-      title: "Go Operations-Agent Harness (pre-release)",
-      techStack: ["Go", "Fyne", "SQLite", "MCP"],
-      description:
-        "Built a local pre-release Go operations harness — daemon, Fyne desktop client and headless CLI — with SQLite run history, bounded turns and pause/stop/resume, per-operation approvals bound to target and expiry, source-linked evidence with contradiction handling, and offline backup/restore that invalidates prior approvals. Provider adapters tested against fixtures, with recorded CLI and native smoke checks.",
-      link: {
-        label: "",
-        href: "",
-      },
-    },
-
     {
       title: "Automated Resume Deployment with GitHub Actions",
       techStack: [
